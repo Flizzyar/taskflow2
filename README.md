@@ -66,3 +66,4 @@ Följande tester körs:
 Testresultatet visas under fliken Actions på GitHub.
 
 En genomförd körning har kontrollerats och samtliga tester godkändes.
+![github-actions](image-2.png)
