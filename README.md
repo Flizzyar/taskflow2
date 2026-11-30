@@ -35,8 +35,10 @@ npx playwright test
 ## Testresultat
 
 Vitest: 5 tester godkända.
+![Vitest – 5 godkända tester](image.png)
 
 Playwright: 3 tester godkända.
+![Playwright – 3 godkända tester](image-1.png)
 
 ## Loggning och övervakning
 
