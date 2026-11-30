@@ -1,0 +1,283 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #26344d;
+}
+
+.header {
+    background: linear-gradient(135deg, #172344, #303f69);
+    color: white;
+    padding: 35px 20px 65px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header h1 {
+    font-size: 3rem;
+}
+
+.header p {
+    color: #c4d0e6;
+}
+
+.stats {
+    display: flex;
+    gap: 15px;
+    max-width: 600px;
+    margin: 30px auto 0;
+}
+
+.stat-card {
+    flex: 1;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+}
+
+.stat-card span {
+    color: #c4d0e6;
+    font-size: 13px;
+}
+
+.stat-card h2 {
+    color: white;
+    font-size: 30px;
+}
+
+.content {
+    max-width: 1000px;
+    margin: -35px auto 0;
+    padding: 0 20px;
+}
+
+.top-panels {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-card {
+    padding: 25px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(24, 43, 78, 0.08);
+}
+
+.form-card h2 {
+    color: #263b5e;
+    font-size: 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 13px;
+    border: 1px solid #dce3ef;
+    border-radius: 9px;
+    background: #f9fbfe;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+button {
+    padding: 11px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.add-button {
+    width: 100%;
+    padding: 14px;
+    background: #303f69;
+    color: white;
+    font-weight: bold;
+}
+
+.add-button:hover {
+    background: #3f629f;
+}
+
+/* Övervakning */
+
+.monitoring {
+    width: 100%;
+}
+
+.monitor-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #e8edf5;
+    color: #65738b;
+}
+
+.monitor-item strong {
+    color: #303f69;
+    font-size: 20px;
+}
+
+.simulation-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+.simulation-toggle input {
+    width: auto;
+    margin: 0;
+}
+
+/* Uppgifter */
+
+.task-section {
+    margin-top: 35px;
+}
+
+.task-heading,
+.task-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-heading h2,
+.task-top h3 {
+    color: #263b5e;
+}
+
+.task-heading span {
+    color: #8491a6;
+    font-size: 13px;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    background: white;
+    color: #65738b;
+    border: 1px solid #e2e8f1;
+}
+
+.filters button.active {
+    background: #303f69;
+    color: white;
+}
+
+.task-card,
+.empty {
+    margin-bottom: 14px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e8edf5;
+    border-radius: 13px;
+}
+
+.task-card p {
+    color: #7c899e;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.status {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.pending {
+    background: #fff2d9;
+    color: #b87916;
+}
+
+.completed {
+    background: #dcf5e7;
+    color: #218653;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.complete-button {
+    background: #e4f0fc;
+    color: #3f629f;
+}
+
+.delete-button {
+    background: #ffeded;
+    color: #d44c4c;
+}
+
+.empty {
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.empty-icon {
+    font-size: 35px;
+    color: #303f69;
+}
+
+.empty p {
+    color: #8995a8;
+}
+
+footer {
+    padding: 40px 10px;
+    color: #929eb1;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Mobil */
+
+@media (max-width: 500px) {
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .stats {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 14px 8px;
+    }
+
+    .content {
+        padding: 0 12px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    .task-top {
+        align-items: flex-start;
+    }
+}

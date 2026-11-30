@@ -1,0 +1,28 @@
+name: Tester
+
+on: [push]
+
+jobs:
+    test:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Hämta projektet
+              uses: actions/checkout@v4
+
+            - name: Installera Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+
+            - name: Installera paket
+              run: npm ci
+
+            - name: Kör enhetstester
+              run: npm run test:run
+
+            - name: Installera Playwright
+              run: npx playwright install --with-deps chromium
+
+            - name: Kör E2E-tester
+              run: npx playwright test
